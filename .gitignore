@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.npy
+# compiled simulators (build commands are in README.md)
+/feasibility/dual_psfb/dual
+/feasibility/dual_psfb/dual_mppt
+/feasibility/dual_psfb/out/
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,17 @@
+GMPP sun 3300 W @390 V; shaded 1314 W @251 V
+E_equal_noSSPR equal SoC  Vpv   410 Ppv   3212 ( 97.3% GMPP) I1  31.3/40.0 I2  31.3/22.5 V 49.7/49.7 ph 0.72 d 0.72/0.72 dI 4.6/4.6 bal 99.5% ip_fw 21.3 iprms 18.2 sdI 0.01/0.01
+A_noSSPR       80/30%     Vpv   408 Ppv   3231 ( 97.9% GMPP) I1   2.1/40.0 I2  60.4/22.5 V 52.1/49.8 ph 0.73 d 0.73/0.73 dI 4.5/4.6 bal 99.7% ip_fw 21.3 iprms 18.2 sdI 0.01/0.01
+B_SSPR_shade   sun        Vpv   397 Ppv   3291 ( 99.7% GMPP) I1  40.0/40.0 I2  22.5/22.5 V 54.0/47.9 ph 0.78 d 0.78/0.46 dI 4.1/4.4 bal 101.2% ip_fw 21.3 iprms 17.8 sdI 0.02/0.03
+B_SSPR_shade   shaded     Vpv   251 Ppv   1314 (100.0% GMPP) I1  24.1/24.1 I2   0.0/ 0.0 V 53.2/46.8 ph 0.88 d 0.88/0.00 dI 2.6/0.0 bal 99.5% ip_fw 8.1 iprms 7.2 sdI 0.01/0.00
+B_SSPR_shade   recovered  Vpv   394 Ppv   3297 ( 99.9% GMPP) I1  40.0/40.0 I2  22.5/22.5 V 54.0/47.9 ph 0.79 d 0.79/0.46 dI 4.1/4.4 bal 101.0% ip_fw 21.3 iprms 17.7 sdI 0.02/0.03
+C_CV           97/30%     Vpv   432 Ppv   2752 ( 83.4% GMPP) I1  13.0/13.0 I2  40.0/40.0 V 54.6/48.8 ph 0.67 d 0.67/0.47 dI 4.4/4.7 bal 99.4% ip_fw 18.3 iprms 15.7 sdI 0.02/0.03
+D_unplug       both       Vpv   397 Ppv   3291 ( 99.7% GMPP) I1  40.0/40.0 I2  22.5/22.5 V 54.0/47.9 ph 0.78 d 0.78/0.46 dI 4.1/4.4 bal 101.2% ip_fw 21.3 iprms 17.8 sdI 0.02/0.03
+D_unplug       EV1 out    Vpv   447 Ppv   2020 ( 61.2% GMPP) I1   0.0/ 0.0 I2  40.0/40.0 V 52.0/48.8 ph 0.54 d 0.00/0.54 dI 0.0/4.9 bal 99.4% ip_fw 13.4 iprms 12.3 sdI 0.00/0.01
+B_SSPR_shade i1 peak after event 40.1 A
+B_SSPR_shade i2 peak after event 22.8 A
+  Vpv range 237.42 409.96
+  settle to 2% of GMPP after 0.050 s: 10.1 ms
+  settle to 2% of GMPP after 0.110 s: 14.0 ms
+D_unplug i1 peak after event 40.1 A
+D_unplug i2 peak after event 40.2 A
+  Vpv range 395.03 446.99

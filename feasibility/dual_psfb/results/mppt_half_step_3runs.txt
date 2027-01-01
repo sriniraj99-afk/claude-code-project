@@ -1,0 +1,17 @@
+peaks (V,W): [[(390, 3300)], [(251, 1314), (403, 713)], [(126, 1066), (264, 1617), (406, 1794)]]
+SGO  sun      runs  3 final 100.00% (min  99.99, sd 0.00) hits>=98%: 3/3  settle   68 ms (max   69)  energy over 0.7 s  99.7%
+SGO  shade-2  runs  3 final  99.97% (min  99.96, sd 0.02) hits>=98%: 3/3  settle   75 ms (max   81)  energy over 0.7 s  95.6%
+SGO  shade-3  runs  3 final  95.95% (min  89.91, sd 4.29) hits>=98%: 2/3  settle  206 ms (max  234)  energy over 0.7 s  92.8%
+SGO1 sun      runs  3 final  99.98% (min  99.98, sd 0.00) hits>=98%: 3/3  settle   72 ms (max   73)  energy over 0.7 s  99.6%
+SGO1 shade-2  runs  3 final  99.88% (min  99.87, sd 0.00) hits>=98%: 3/3  settle  102 ms (max  105)  energy over 0.7 s  94.8%
+SGO1 shade-3  runs  3 final  99.29% (min  98.63, sd 0.55) hits>=98%: 3/3  settle   80 ms (max   92)  energy over 0.7 s  97.9%
+PSO  sun      runs  3 final  99.88% (min  99.82, sd 0.07) hits>=98%: 3/3  settle   71 ms (max   72)  energy over 0.7 s  99.5%
+PSO  shade-2  runs  3 final  99.92% (min  99.84, sd 0.06) hits>=98%: 3/3  settle  181 ms (max  240)  energy over 0.7 s  92.7%
+PSO  shade-3  runs  3 final  99.91% (min  99.83, sd 0.06) hits>=98%: 3/3  settle  247 ms (max  303)  energy over 0.7 s  97.0%
+P&O  sun      runs  1 final  99.67% (min  99.67, sd 0.00) hits>=98%: 1/1  settle  165 ms (max  165)  energy over 0.7 s  99.1%
+P&O  shade-2  runs  1 final  54.18% (min  54.18, sd 0.00) hits>=98%: 0/1  settle    6 ms (max    6)  energy over 0.7 s  54.2%
+P&O  shade-3  runs  1 final  99.82% (min  99.82, sd 0.00) hits>=98%: 1/1  settle    0 ms (max    0)  energy over 0.7 s  99.8%
+guard 0 EV1 away 0.7-1.1 s: P 3300 2020 3282 3300 min last 3300 restarts 2.0 (windows before/away/back/last)
+guard 1 EV1 away 0.7-1.1 s: P 3300 2020 3298 3300 min last 3300 restarts 0.0 (windows before/away/back/last)
+worst at ('shade', 'shade', 3, 1, 1) 1.4616
+max port current 46.6 A
